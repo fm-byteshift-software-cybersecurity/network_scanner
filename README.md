@@ -119,11 +119,10 @@ This project is provided for authorized security testing, network administration
 
 Only scan networks and systems where you have explicit authorization.
 
----
+## Author
 
-## 👤 Maintained By
-This project is developed and maintained by **FM ByteShift Software**
+**Fernando Magalhães**  
+CEO – FM ByteShift Software
 
-**Fernando Magalhães** CEO – FM ByteShift Software  
-✉️ [contact@fmbyteshiftsoftware.com](mailto:contact@fmbyteshiftsoftware.com)  
-🌐 [fmbyteshiftsoftware.com](https://fmbyteshiftsoftware.com) 
+🌐 [fmbyteshiftsoftware.com](https://fmbyteshiftsoftware.com/)  
+🔐 [Cybersecurity Pain Intelligence](https://cybersecuritypainintelligence.com/) 
